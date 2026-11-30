@@ -1,14 +1,48 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Homify - Skilled women of Lahore, one place</title>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config={theme:{extend:{colors:{plum:'#4a1d4f',brand:'#e8457a',cream:'#fff8f0'},fontFamily:{display:['Fredoka','sans-serif']}}}}</script>
-<link rel="stylesheet" href="style.css"/></head>
-<body>
-<header class="sticky top-0 z-10 border-b border-plum/10 bg-cream/90 backdrop-blur"><div class="mx-auto flex max-w-6xl items-center justify-between p-4">
-<a href="#/" class="font-display text-3xl font-bold">🏠 homify</a>
-<nav class="flex items-center gap-4 text-sm font-medium"><a href="#/browse" class="hidden sm:block">Browse skills</a><a href="#/login">Log in</a><a href="#/signup" class="btn !py-2">Join as a seller</a></nav></div></header>
-<div id="app"></div>
-<footer class="mt-20 bg-plum p-8 text-center text-cream"><p class="font-display text-2xl">homify</p><p class="mt-2 text-sm opacity-80">Empowering skills. Connecting dreams. Skilled women of Lahore, one place.</p></footer>
-<script src="data.js"></script><script src="app.js"></script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Homify - Skilled women of Lahore, one place</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              plum: 'rgb(var(--plum) / <alpha-value>)',
+              brand: 'rgb(var(--brand) / <alpha-value>)',
+              cream: 'rgb(var(--cream) / <alpha-value>)',
+            },
+            fontFamily: { display: ['var(--fh)'] },
+          },
+        },
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="sticky top-0 z-10 border-b border-plum/10 bg-cream/90 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between p-4">
+        <a href="#/" class="font-display text-3xl font-bold">🏠 homify</a>
+        <nav class="flex items-center gap-4 text-sm font-medium">
+          <a href="#/browse" class="hidden sm:block">Browse skills</a><a href="#/login">Log in</a
+          ><a href="#/signup" class="btn !py-2">Join as a seller</a>
+        </nav>
+      </div>
+    </header>
+    <div id="app"></div>
+    <footer class="mt-20 bg-plum p-8 text-center text-cream">
+      <p class="font-display text-2xl">homify</p>
+      <p class="mt-2 text-sm opacity-80">
+        Empowering skills. Connecting dreams. Skilled women of Lahore, one place.
+      </p>
+    </footer>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
