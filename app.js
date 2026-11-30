@@ -30,7 +30,7 @@ function Landing() {
 <p class="mx-auto mt-4 max-w-xl opacity-80">Find trusted women in your part of Lahore for stitching, baking, mehndi and more. Contact them directly, with no middle person.</p>
 <div class="card mx-auto mt-8 grid max-w-3xl gap-3 sm:grid-cols-[1fr_1fr_auto]"><select id="hc" class="inp">${catOpts('', 'Any skill')}</select><select id="ha" class="inp">${areaOpts('', 'Anywhere in Lahore')}</select>
 <button class="btn" onclick="location.hash='#/browse?cat='+$('hc').value+'&area='+$('ha').value">Search</button></div></section>
-<section class="mx-auto mt-16 max-w-6xl px-4"><h2 class="mb-6 text-center text-3xl font-semibold">Services you can find on Homify</h2><div class="grid grid-cols-2 gap-4 sm:grid-cols-4">${CATS.map((x) => `<a href="#/skill/${x.id}" style="background:${x.bg}" class="rounded-3xl p-6 text-center font-medium transition hover:scale-105"><div class="text-5xl">${x.icon}</div><p class="mt-2">${x.name}</p></a>`).join('')}</div></section>
+<section class="mx-auto mt-16 max-w-7xl px-4"><h2 class="mb-6 text-center text-3xl font-semibold">Services you can find on Homify</h2><div class="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7 lg:gap-3">${CATS.map((x) => `<a href="#/skill/${x.id}" style="background:${x.bg}" class="rounded-3xl p-6 text-center font-medium transition hover:scale-105 lg:p-3 lg:text-sm"><div class="text-5xl lg:text-4xl">${x.icon}</div><p class="mt-2">${x.name}</p></a>`).join('')}</div></section>
 <section class="mx-auto mt-16 max-w-6xl px-4"><h2 class="mb-6 text-3xl font-semibold">Top-rated near you</h2><div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">${VENDORS.filter(
     (v) => v.rating >= 4.8,
   )
